@@ -804,6 +804,18 @@
     "detectedAt": "2026-11-26T05:19:00.065Z"
   },
   {
+    "id": "police:26jv35",
+    "source": "Politiloggen",
+    "date": "2026-11-29",
+    "type": "unplanned",
+    "title": "Trafikk — Nordenga Bru",
+    "start": "06:34",
+    "end": null,
+    "desc": "Det var vært en trafikkulykke mellom en buss og en personbil på Nordenga bru før krysset Dronning Eufemias gate. Det er ikke meldt om personskade, men det er materielle skader. Vi og brannvesenet er på stedet. Ett felt er stengt. Bergningsbil er på vei for å hente personbilen.",
+    "url": "https://politiloggen.politiet.no/",
+    "detectedAt": "2026-11-29T06:18:15.734Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
