@@ -804,16 +804,40 @@
     "detectedAt": "2026-11-26T05:19:00.065Z"
   },
   {
+    "id": "news:2026-11-27:unplanned",
+    "source": "News (Avisa Oslo)",
+    "date": "2026-11-27",
+    "type": "unplanned",
+    "title": "Fikk nådeløs beskjed i retten. Spesielt utested i sentrum stengt: – Først og fremst trist",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Avisa Oslo. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMjFqaWI3Yjktb3FBOVBFaG55Mng4RUtQcllKWERqUVJPNDZRLWFOYnM3Z0x6aE1WellXNXZOSG9fNXZLZVFJbzYxOFdyeG1hbXVTd3pXUWZ4dDNOak5mMGtibXJBdkxNRFMzQVJiQWdFQ3N2UGk5TWdrS2ZMT19YcExBcm5fZzFtN0dDM2FXQW0xc0VCc3owSVB5MHpBc2VqNWpQcnhhTUhjQVVCVVJna0VCSFU5X1hDdkV1WTY3WmJFU3MxeUd4Sw?oc=5",
+    "detectedAt": "2026-11-29T15:47:06.500Z"
+  },
+  {
     "id": "police:26jv35",
     "source": "Politiloggen",
     "date": "2026-11-29",
     "type": "unplanned",
     "title": "Trafikk — Nordenga Bru",
     "start": "06:34",
-    "end": null,
-    "desc": "Det var vært en trafikkulykke mellom en buss og en personbil på Nordenga bru før krysset Dronning Eufemias gate. Det er ikke meldt om personskade, men det er materielle skader. Vi og brannvesenet er på stedet. Ett felt er stengt. Bergningsbil er på vei for å hente personbilen.",
+    "end": "11:53",
+    "desc": "Det var vært en trafikkulykke mellom en buss og en personbil på Nordenga bru før krysset Dronning Eufemias gate. Det er ikke meldt om personskade, men det er materielle skader. Vi og brannvesenet er på stedet. Ett felt er stengt. Bergningsbil er på vei for å hente personbilen. Vi mistenker kjøring i ruspåvirket tilsta…",
     "url": "https://politiloggen.politiet.no/",
     "detectedAt": "2026-11-29T06:18:15.734Z"
+  },
+  {
+    "id": "ruter:RUT:SituationNumber:2026-77573-1",
+    "source": "Ruter",
+    "date": "2026-11-29",
+    "type": "event",
+    "title": "Avgangen stopper ikke mellom Holmsbu kirke og Jahrenbakkene",
+    "start": "15:58",
+    "end": "16:57",
+    "desc": "Avgangen fra Åsheim bussterminal kl. 15:58 i retning Sætre bussterminal stopper ikke mellom Holmsbu kirke kl. 16:07 og Jahrenbakkene kl. 16:11. Dette skyldes et arrangement.",
+    "url": "https://ruter.no/en/traffic-info/",
+    "detectedAt": "2026-11-29T15:47:06.500Z"
   },
   {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
