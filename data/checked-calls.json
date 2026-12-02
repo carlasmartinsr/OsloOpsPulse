@@ -1,10 +1,5 @@
 [
   {
-    "ship": "Sky Princess",
-    "etaDate": "2026-10-31",
-    "checkedAt": "2026-10-30T12:03:21.939Z"
-  },
-  {
     "ship": "AIDAluna",
     "etaDate": "2026-11-05",
     "checkedAt": "2026-11-04T13:42:36.154Z"
@@ -38,5 +33,10 @@
     "ship": "Mein Schiff 3",
     "etaDate": "2026-11-30",
     "checkedAt": "2026-11-29T14:58:37.956Z"
+  },
+  {
+    "ship": "Amadea",
+    "etaDate": "2026-12-02",
+    "checkedAt": "2026-12-02T01:04:07.715Z"
   }
 ]
