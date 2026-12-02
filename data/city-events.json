@@ -852,6 +852,18 @@
     "detectedAt": "2026-11-30T15:12:24.357Z"
   },
   {
+    "id": "news:2026-12-01:unplanned",
+    "source": "News (Sandefjords Blad)",
+    "date": "2026-12-01",
+    "type": "unplanned",
+    "title": "Ny MC-klubb i sentrum stengt to helger på rad: – Føler seg jaktet på av politiet",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Sandefjords Blad. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGZHcHFWcl9nUTV4T1U2d2R5anFKSGNBQzlaa2lydlkxWmVoWFJ2ekhpTERnc2hhR0JUTDM4ZkFhaW1HcWsxOW5HazczcEliTEFmUmZEWUNZMTZQRXZGZVhIOTR2a01VeEdkZUpCdmZqTWdWckI2Y09ocFp1NUgtbUZ5QW9oa0RidVZzYUZUcGlyWEE3SkpOUWF0V1ZxdHRkV3VGQnNJTWItZ2M0bFE?oc=5",
+    "detectedAt": "2026-12-02T02:03:17.984Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
