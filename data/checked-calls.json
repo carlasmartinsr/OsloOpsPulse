@@ -38,5 +38,10 @@
     "ship": "Amadea",
     "etaDate": "2026-12-02",
     "checkedAt": "2026-12-02T01:04:07.715Z"
+  },
+  {
+    "ship": "Trollfjord",
+    "etaDate": "2026-12-04",
+    "checkedAt": "2026-12-03T06:07:50.442Z"
   }
 ]
