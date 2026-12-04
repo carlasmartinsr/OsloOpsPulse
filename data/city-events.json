@@ -864,6 +864,18 @@
     "detectedAt": "2026-12-02T02:03:17.984Z"
   },
   {
+    "id": "police:26398m",
+    "source": "Politiloggen",
+    "date": "2026-12-03",
+    "type": "unplanned",
+    "title": "Trafikk — Ulven",
+    "start": "13:31",
+    "end": "16:39",
+    "desc": "E6 inngående i Ulvensplitten har to lastebiler kollidert. E6 inngående mot sentrum er sperret, all trafikk går Ulvensplitten mot Ring 3. Det fremstår som en påkjørsel bakfra. En person er bevistløs og får helsebehandling. Det er også lekkasje av diesel fra kjøretøyene. Det meldes om mye kø på E6 inngående mot Oslo nor…",
+    "url": "https://politiloggen.politiet.no/",
+    "detectedAt": "2026-12-04T01:50:11.470Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
