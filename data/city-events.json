@@ -853,14 +853,14 @@
   },
   {
     "id": "news:2026-12-01:unplanned",
-    "source": "News (Sandefjords Blad)",
+    "source": "News (VårtOslo)",
     "date": "2026-12-01",
     "type": "unplanned",
-    "title": "Ny MC-klubb i sentrum stengt to helger på rad: – Føler seg jaktet på av politiet",
+    "title": "Anna (32) angrepet og skadd under ukrainsk demonstrasjon foran Stortinget: - De ropte at alle ukrainere skal …",
     "start": null,
     "end": null,
-    "desc": "Headline reported by Sandefjords Blad. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGZHcHFWcl9nUTV4T1U2d2R5anFKSGNBQzlaa2lydlkxWmVoWFJ2ekhpTERnc2hhR0JUTDM4ZkFhaW1HcWsxOW5HazczcEliTEFmUmZEWUNZMTZQRXZGZVhIOTR2a01VeEdkZUpCdmZqTWdWckI2Y09ocFp1NUgtbUZ5QW9oa0RidVZzYUZUcGlyWEE3SkpOUWF0V1ZxdHRkV3VGQnNJTWItZ2M0bFE?oc=5",
+    "desc": "Headline reported by VårtOslo. 1 other report the same day (Sandefjords Blad). Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOajA5QWtkb1RiNDVla3hUZjdZS21tYWpJZ25RUWVhQVFLcWdVT1FwTXA5QUpxSFM0aWJkR1pBZlZrRjE1bHZRYjNiX2hIeGRmaTd5MzJITnFoSXFsX1d3NEJWQ2djcF9ZVXdfVWFOT29mTGJPV1JoWDNiak4tdWlwVDVqVmtGamRYZlk5TkQzc1ZTOFZ1OElHZVpVZEtiYkppWEVEclhPSTduYnBya2VrNlFpdWRleThRV3dfUVliVnpyc1dhekwxbG1FTHNQckZUMnZmRVRCY3llaFNROWFSa0N1UFdtUm52bllSaml4dkFyd2RLWk00ODZvdTNLRU9odldGaU1ERzVSQQ?oc=5",
     "detectedAt": "2026-12-02T02:03:17.984Z"
   },
   {
@@ -874,6 +874,18 @@
     "desc": "E6 inngående i Ulvensplitten har to lastebiler kollidert. E6 inngående mot sentrum er sperret, all trafikk går Ulvensplitten mot Ring 3. Det fremstår som en påkjørsel bakfra. En person er bevistløs og får helsebehandling. Det er også lekkasje av diesel fra kjøretøyene. Det meldes om mye kø på E6 inngående mot Oslo nor…",
     "url": "https://politiloggen.politiet.no/",
     "detectedAt": "2026-12-04T01:50:11.470Z"
+  },
+  {
+    "id": "news:2026-12-05:event",
+    "source": "News (Avisa Oslo)",
+    "date": "2026-12-05",
+    "type": "event",
+    "title": "Julemarked, Vippa | Folk strømmer til markedet i sentrum: – Så gøy å se",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Avisa Oslo. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1MMFoxWjQ4cDZGd3h0T01TMVF2TnJNOFY5RU9hQVFXemNFN25fVXJVbVNibGNmNFljTzU4bDdzNnZSSnNMMjhEYW01YXhJQkdUWDR2TkFSb2pqZ3lyYW90SG4xR2k2MFRldkdVMTdSa1ZkVGtHczVIdQ?oc=5",
+    "detectedAt": "2026-12-05T12:29:12.069Z"
   },
   {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
