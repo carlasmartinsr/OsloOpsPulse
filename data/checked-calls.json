@@ -1,10 +1,5 @@
 [
   {
-    "ship": "AIDAluna",
-    "etaDate": "2026-11-05",
-    "checkedAt": "2026-11-04T13:42:36.154Z"
-  },
-  {
     "ship": "Trollfjord",
     "etaDate": "2026-11-06",
     "checkedAt": "2026-11-05T13:55:23.470Z"
@@ -43,5 +38,10 @@
     "ship": "Trollfjord",
     "etaDate": "2026-12-04",
     "checkedAt": "2026-12-03T06:07:50.442Z"
+  },
+  {
+    "ship": "Mein Schiff 3",
+    "etaDate": "2026-12-07",
+    "checkedAt": "2026-12-06T15:09:06.833Z"
   }
 ]
