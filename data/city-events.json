@@ -1032,6 +1032,18 @@
     "detectedAt": "2026-12-09T22:18:07.896Z"
   },
   {
+    "id": "news:2026-12-11:unplanned",
+    "source": "News (Avisa Oslo)",
+    "date": "2026-12-11",
+    "type": "unplanned",
+    "title": "Skulle åpnet i november – fortsatt sperret ved Oslo S: – Vi vet mange har ventet",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Avisa Oslo. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxON3ZXblZMSk1DTU5ZZ0lFTWFEcTFrUXdHRGd1dkw4N09xM0I1cy1XYkpPNWpoa1VXVFdEbVZLUjZ3UFJiZUVZUEtOMFdReHhGUkI4R1JaY29SVU1HbkdOcnZGMDZ4bVpBTkl4OVFWVEU2RXYtRWNiNkVQSmxRRVpuOV9zTXMzSEJuZnd0X1NkVGtIc1NXSTZTMEdFcnpKVHZ6Q04wSnN4ZThqenZxVGJGSlV6aC02dw?oc=5",
+    "detectedAt": "2026-12-11T21:15:25.968Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
