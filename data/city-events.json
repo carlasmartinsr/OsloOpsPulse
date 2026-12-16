@@ -1044,6 +1044,18 @@
     "detectedAt": "2026-12-11T21:15:25.968Z"
   },
   {
+    "id": "police:26kmgb",
+    "source": "Politiloggen",
+    "date": "2026-12-16",
+    "type": "unplanned",
+    "title": "Andre hendelser — Sentrum",
+    "start": "14:47",
+    "end": "19:44",
+    "desc": "Nødetatene er i Rosenkrantz`gate 16 hvor det er hull på en vannledning med varmt vann. Varmt vann og damp har kommet opp av bakken og en person har blitt skadet som følge av dette. Et større område er avsperret. Det er ikke melding om flere skadde. Personen som er skadet er kjørt sykehus med brannskader. Vi har sperre…",
+    "url": "https://politiloggen.politiet.no/",
+    "detectedAt": "2026-12-16T22:06:03.502Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
