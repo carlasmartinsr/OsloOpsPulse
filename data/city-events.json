@@ -1068,6 +1068,18 @@
     "detectedAt": "2026-12-21T18:42:37.501Z"
   },
   {
+    "id": "news:2026-12-25:unplanned",
+    "source": "News (Avisa Oslo)",
+    "date": "2026-12-25",
+    "type": "unplanned",
+    "title": "Nesten alt er stengt. Hos sentrumsbaren er det fullt hus: – Kan bli litt mye",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Avisa Oslo. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmZ0c3JsQk0tRHJUSTlYU1JuZy12MDlhLWpvSEZmTzB1RXlBVUtVRkNRcjd2bTZLZzNzSmtaU29FUE1vZkFRTlRaWEgyblhLbGJQQUgwRDBNNnIwNmdDZWFhQWVjckFvSmJVZ3JXeXNIUTFqc3RUay1qTDJaVnJiU3VENWtGaU5mVGFpZ2VHcTdRWkUzSjY5cU5yTGNCdDY1U2tvX25qT2lTaU5BVVE?oc=5",
+    "detectedAt": "2026-12-25T21:27:35.331Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
