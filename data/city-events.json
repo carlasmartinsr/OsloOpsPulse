@@ -1080,6 +1080,18 @@
     "detectedAt": "2026-12-25T21:27:35.331Z"
   },
   {
+    "id": "news:2026-12-28:unplanned",
+    "source": "News (Avisa Valdres)",
+    "date": "2026-12-28",
+    "type": "unplanned",
+    "title": "Fagernes sentrum, Fart og råning | Maiken (17): – Mange unge vil bli veldig skuffa om gata blir stengt",
+    "start": null,
+    "end": null,
+    "desc": "Headline reported by Avisa Valdres. Auto-detected from the news feed — the date is inferred from the headline, so check dates and times.",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDdmcUdER3Y3S1lDMXlxbFZOUGFUNUJ1RlZDMENWNlE5ZUJMeWNnNTAyREx2S1pMVjdHWmttT3VPLXFZRTY3Wm9rZU0tWktudmZtNVJNWmtsLUJlWWNZd2g3bmM2T1ROcFR1WGFWZWZhdEo4Y3JmUUxZU0RpZVlQblB6cU1kNjVFM0pISTQtR2FYUUJXaEJORmZnbkJNbzRleGYzZ0RKbkk?oc=5",
+    "detectedAt": "2026-12-31T09:44:46.683Z"
+  },
+  {
     "id": "watch:bogstadveien-markedsdag:2027-05-22",
     "source": "Bogstadveien.no",
     "date": "2027-05-22",
